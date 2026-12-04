@@ -1,0 +1,19 @@
+# Ignore everything inside staging directories, EXCEPT .gitkeep
+uCgamma/obj/*
+!uCgamma/obj/.gitkeep
+
+uCgamma/bobj/*
+!uCgamma/bobj/.gitkeep
+
+uCgamma/gobj/*
+!uCgamma/gobj/.gitkeep
+
+uCgamma/gbin/*
+!uCgamma/gbin/.gitkeep
+
+uCgamma/bsrc/*
+!uCgamma/bsrc/.gitkeep
+
+# Ignore the extracted gcc2 toolchain bundle
+bin/gcc*
+pluto/
